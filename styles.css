@@ -1,0 +1,106 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(47, 88%, 63%);
+}
+
+/*---------------------------MAIN---------------------------*/
+
+.box{
+    width: 80%;
+    max-width: 375px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    border: 1px solid #000;
+    box-shadow: 10px 10px 0 0;
+    font-family: "FigtreeVariable";
+}
+
+/*---------------------------IMAGENES---------------------------*/
+
+.img_decoracion{
+    width: 100%;
+    border-radius: inherit;
+}
+
+.img_avatar{
+    width: 32px;
+    height: 32px;
+}
+
+.info_persona{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "FigtreeVariableMedium";
+    font-weight: 800;
+}
+
+/*---------------------------PARRAFOS---------------------------*/
+
+.learning{
+    background-color: hsl(47, 88%, 63%);
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-family: "FigtreeVariableExtraBold";
+    margin-bottom: 0;
+}
+
+.fecha{
+    font-family: "FigtreeVariableMedium";
+}
+
+.titulo{
+    font-family: "FigtreeVariableExtraBold";
+    color: hsl(0, 0%, 7%);
+}
+
+.informacion{
+    color: hsl(0, 0%, 42%);
+}
+
+/*---------------------------FOOTER---------------------------*/
+.attribution {
+    width: 100%;
+    font-size: 0.6875rem;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+/*--------------------------FUENTES---------------------------*/
+@font-face {
+    font-family: "FigtreeVariable";
+    src: url("assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "FigtreeItalicVariable";
+    src: url("assets/fonts/Figtree-Italic-VariableFont_wght.ttf") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "FigtreeVariableExtraBold";
+    src: url("assets/fonts/static/Figtree-ExtraBold.ttf") format("truetype");
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: "FigtreeVariableMedium";
+    src: url("assets/fonts/static/Figtree-Medium.ttf") format("truetype");
+    font-weight: 500;
+}
